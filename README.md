@@ -11,7 +11,6 @@ the computer.
 | Mac with Apple chip (M1 and later) | `Risk-on-Radar_<version>_aarch64.dmg` |
 | Mac with Intel chip | `Risk-on-Radar_<version>_x64.dmg` |
 | Windows | `Risk-on-Radar_<version>_x64-setup.exe` |
-| Linux | `.AppImage`, `.deb` or `.rpm` |
 
 Once installed, the app finds new versions by itself (Library tab, "Check for updates") and
 installs one only after asking. Every update is signed, and the app installs only updates signed
