@@ -1,16 +1,16 @@
-# Risk on Radar desktop app: downloads
+# RoR Studio: downloads
 
-Installers of the Risk on Radar desktop app. The app opens machine FMEA files built by
-[Risk on Radar](https://riskonradar.com) and saves the engineer's edits into them. Files stay on
-the computer.
+Installers of RoR Studio, the desktop app of [Risk on Radar](https://riskonradar.com). Up to 0.10.1
+the app itself was called Risk on Radar. It opens machine FMEA files and saves the engineer's edits
+into them. Files stay on the computer.
 
 **Download the latest version from [Releases](https://github.com/riskonradar/desktop-releases/releases/latest).**
 
 | Computer | File |
 |---|---|
-| Mac with Apple chip (M1 and later) | `Risk-on-Radar_<version>_aarch64.dmg` |
-| Mac with Intel chip | `Risk-on-Radar_<version>_x64.dmg` |
-| Windows | `Risk-on-Radar_<version>_x64-setup.exe` |
+| Mac with Apple chip (M1 and later) | `RoR-Studio_<version>_aarch64.dmg` |
+| Mac with Intel chip | `RoR-Studio_<version>_x64.dmg` |
+| Windows | `RoR-Studio_<version>_x64-setup.exe` |
 
 Once installed, the app finds new versions by itself (Library tab, "Check for updates") and
 installs one only after asking. Every update is signed, and the app installs only updates signed
